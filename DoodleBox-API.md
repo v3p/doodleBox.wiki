@@ -58,10 +58,6 @@ Returns the angle between x1, y1 and x2, y2 in radians
 # dist(x1, y1, x2, y2)
 Returns the distance betwen x1 ,y1, and x2, y2
 
-
-"clear", "mode", "circle", "rect", "line", "noLoop", "loadFile", "size", "randomColor", "color", "background", "normal",
-	"lerp", "clamp", "dist", "floor", "ceil", "sin", "cos", "tan", "random", "noise", "angle"
-
 ## Global variables
 Doodle box has a few global variables that can be useful for doodles
 
