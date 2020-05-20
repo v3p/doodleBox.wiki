@@ -22,6 +22,9 @@ Renames the currently loaded project.
 ## openProjectFolder()
 Opens the project folder in your OS
 
+## export()
+Exports the current project so it can run in Löve outside of DoodleBox.
+
 # Configuration
 ## fontSize(pt)
 Changes the font size for the console & the code editor
