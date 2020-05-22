@@ -30,6 +30,10 @@ Returns the angle between v1 and v2
 Returns the distance between v1 and v2
 
 # Manipulating vectors
+The following functions are methods of the vector object
+`myVector:setLength(12)`
+
+
 ## vec:set(x, y)
 Sets the values of the vector. The arguments are optional, If they're not provided they default to 0.
 
