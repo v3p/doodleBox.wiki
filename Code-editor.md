@@ -17,7 +17,10 @@ Saves the project
 ## ctrl/cmd + (1, 2, 3, 4, 5, 6, 7, 8, 9)
 Select a tab
 
-## ctrl/cmd + x
-Deletes the current line*
+## ctrl/cmd + d
+Duplicates the current line
+
+## ctrl/cmd + up/down
+Moves the current line
 
 Selecting text is yet to be implemented but it is a planned feature.
