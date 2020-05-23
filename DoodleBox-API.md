@@ -16,7 +16,7 @@ or not
 
 # Graphics related functions
 ## clear()
-Clears the canvas. The canvas is not cleared every frame by default.
+Clears the main canvas. The canvas is not cleared every frame by default.
 
 ## color(r, g, b, a)
 Sets the current color. Anything drawn after calling this function will have the color set by it. It's a shorthand to [love.graphics.setColor](https://love2d.org/wiki/love.graphics.setColor), Though with some tweaks.
@@ -47,7 +47,7 @@ Draws a line
 
 # Math functions
 ## sin(), cos(), tan()
-Your basic trigonometry functions, Shorthands to the lua math library
+Your basic trig functions, Shorthands to the lua math library
 
 ## normal(v, min, max)
 Normalizes "v" to the range of 0 to 1.
@@ -73,5 +73,5 @@ The width and height of the doodle window
 ## mouseX & mouseY
 The position of the mouse.
 
-## PI & TWOPI
-Pi and Pi * 2. Useful when dealing with angles
+## PI & TWO_PI
+Pi and Pi * 2.
