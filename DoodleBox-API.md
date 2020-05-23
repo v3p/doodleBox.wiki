@@ -1,5 +1,7 @@
 In DoodleBox you can write regular old [löve](https://love2d.org/) code, But it has it's own API on top of it. The main purpose of it is to make the code more compact, And therefore faster to write.
 
+The API is pretty heavily inspired by [Processing](https://processing.org/)
+
 # Setup
 ## size(width, height)
 This function sets the resolution of your project. It's a shorthand to `love.window.setMode()`, Though it doesn't pass on any flags.
