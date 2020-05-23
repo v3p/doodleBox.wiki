@@ -23,4 +23,4 @@ Duplicates the current line
 ## ctrl/cmd + up/down
 Moves the current line
 
-Selecting text is yet to be implemented but it is a planned feature.
+Selecting text & proper copying and pasting is yet to be implemented but it is a planned feature.
